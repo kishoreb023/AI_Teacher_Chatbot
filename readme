@@ -1,0 +1,23 @@
+# 📚 AI Teacher Chatbot — Gemini
+
+An educational chatbot powered by **Google Gemini** and **Streamlit**, supporting **English**, **Hindi**, and **Telugu**.  
+It explains concepts like a real teacher, with clear explanations and examples.
+
+---
+
+## 🚀 Features
+- 🌍 **Multilingual Support** — English, Hindi, and Telugu
+- 🎯 **Educational Focus** — Designed for clear and accurate learning
+- 🎨 **Professional UI** — Clean, responsive, and elegant Streamlit interface
+- 🔄 **Automatic Translation** — Adapts answers to the selected language
+- ⚡ **Gemini AI Models** — Uses `gemini-1.5-flash` with fallback to `gemini-1.5-pro`
+
+---
+
+## 📦 Installation
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/yourusername/ai-teacher-chatbot-gemini.git
+cd ai-teacher-chatbot-gemini
+streamlit run streamlit_app.py

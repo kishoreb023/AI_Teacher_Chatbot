@@ -1,0 +1,4 @@
+python-dotenv
+deep-translator
+langdetect
+google-generativeai
